@@ -16,3 +16,10 @@ data/raw/gh/
 
 # skill-installer lock (tooling metadata for a skill that is not shipped here)
 skills-lock.json
+
+*.out
+*.exe
+build/
+.env
+.env.*
+.venv/
